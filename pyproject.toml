@@ -1,9 +1,8 @@
 [project]
 name = "pz-rail-yaw"
-requires-python = ">=3.10"
-license = { file = "LICENSE" }
-description = "Wrapper around the yet_another_wizz clustering redshift code for RAIL"
-readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+readme = "README.md"
 authors = [
     { name = "LSST Dark Energy Science Collaboration (DESC)", email = "lsst-desc-rail-admin@slac.stanford.edu" },
 ]
