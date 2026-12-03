@@ -734,7 +734,7 @@ class YawNzCombine(
             A handle for the `YawClusteringNz` instance that holds the combined
             clustering redshift estimate.
         """
-        for tag, fit in tracer_fits.items():
+        for tag, fit in kwargs.items():
             self.set_data(tag, fit)
 
         self.run()
