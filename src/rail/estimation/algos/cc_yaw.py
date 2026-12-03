@@ -718,7 +718,7 @@ class YawNzCombine(
         ("output", YawNzHandle),
     ]
 
-    def combine(self, **tracer_fits: YawFitHandle | YawAmplitudeFit) -> YawNzHandle:
+    def combine(self, **tracer_fits: YawFitHandle | YawAmplitudeFit, **kwargs: Any) -> YawNzHandle:
         """
         Combine the fitted amplitudes of all tracers into a redshift estimate.
 
