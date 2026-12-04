@@ -718,13 +718,13 @@ class YawNzCombine(
         ("output", YawNzHandle),
     ]
 
-    def combine(self, **tracer_fits: YawFitHandle | YawAmplitudeFit) -> YawNzHandle:
+    def combine(self, **kwargs: YawFitHandle | YawAmplitudeFit) -> YawNzHandle:
         """
         Combine the fitted amplitudes of all tracers into a redshift estimate.
 
         Parameters
         ----------
-        **tracer_fits : YawAmplitudeFit
+        **kwargs : YawAmplitudeFit
             The fitted amplitudes of each tracer, given as keyword arguments
             named after the stage inputs, i.e. `fit_{tracer}`.
 
@@ -734,7 +734,7 @@ class YawNzCombine(
             A handle for the `YawClusteringNz` instance that holds the combined
             clustering redshift estimate.
         """
-        for tag, fit in tracer_fits.items():
+        for tag, fit in kwargs.items():
             self.set_data(tag, fit)
 
         self.run()
